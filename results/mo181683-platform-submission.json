@@ -1,19 +1,17 @@
 {
-  "checked_utc": "2026-12-03T16:32:19.718225+00:00",
-  "status": "not_submitted",
-  "target": "mo-181683.R2.H1",
-  "local_verdict": "accepted",
-  "pr_created": false,
+  "created_utc": "2026-12-03T16:36:34.847089+00:00",
+  "status": "awaiting_user_pr_form",
+  "branch": "codex/mo-181683-r2-h1-certified",
+  "head": "1aa453cd627aff8cc7b58dbf7f2bf86d03b0987f",
+  "base": "7f5e0bbdd1037c502ba75c1568f45719830447b6",
+  "fork_parent": "b46ed0b8b873271d72a1d5582f733475f7859930",
+  "file": "proofs/mo-181683.R2.H1.lean",
   "proof_sha256": "d9fa2bfecc8aa9c450eaccc13f390316a58a8210c0544260153bff47863d3669",
-  "attempted_branch": "codex/mo-181683-r2-h1-certified",
-  "remote_branch_state": "unconfirmed after ambiguous HTTP 502 responses; inspect before any retry",
-  "failures": [
-    "Git smart-HTTP push timed out after partial-clone object transfer; process tree stopped",
-    "GitHub Git tree creation returned HTTP 502 after bounded retries",
-    "GitHub Contents workflow stopped at branch creation with HTTP 502",
-    "GitHub MCP create_branch returned HTTP 502",
-    "Browser compare page displayed This page is taking too long to load"
-  ],
-  "authorization": "gh keyring login Atlas-did; no 401/403 permission denial was observed",
-  "next_action": "Inspect actual remote branch/PR state, recheck upstream prerequisites and duplicate status, then resume publication"
+  "exact_local_diff": "A\tproofs/mo-181683.R2.H1.lean",
+  "method": "Non-force Git push with known fork and checked upstream parents",
+  "pr_created": false,
+  "checked_utc": "2026-12-03T16:39:39.542434+00:00",
+  "next_action": "User reviews the GitHub MCP create-pull-request form and clicks Submit; then verify the actual PR result",
+  "latest_exact_author_search": "complete; zero open matching PRs at this check",
+  "request_source": "GitHub MCP create_pull_request rendered an interactive form; no PR was created"
 }
