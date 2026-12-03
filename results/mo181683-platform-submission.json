@@ -1,6 +1,6 @@
 {
   "created_utc": "2026-12-03T16:36:34.847089+00:00",
-  "status": "awaiting_user_pr_form",
+  "status": "creation_api_failed_no_pr_found",
   "branch": "codex/mo-181683-r2-h1-certified",
   "head": "1aa453cd627aff8cc7b58dbf7f2bf86d03b0987f",
   "base": "7f5e0bbdd1037c502ba75c1568f45719830447b6",
@@ -10,8 +10,18 @@
   "exact_local_diff": "A\tproofs/mo-181683.R2.H1.lean",
   "method": "Non-force Git push with known fork and checked upstream parents",
   "pr_created": false,
-  "checked_utc": "2026-12-03T16:39:39.542434+00:00",
-  "next_action": "User reviews the GitHub MCP create-pull-request form and clicks Submit; then verify the actual PR result",
+  "checked_utc": "2026-12-03T16:57:25.385153+00:00",
+  "next_action": "No form click is currently required. Retry once the GitHub endpoint recovers, first rechecking exact-head PR state to prevent duplicates",
   "latest_exact_author_search": "complete; zero open matching PRs at this check",
-  "request_source": "GitHub MCP create_pull_request rendered an interactive form; no PR was created"
+  "request_source": "User explicitly requested gh CLI/API instead of the prior MCP form",
+  "actual_creation_attempt": "POST /repos/lefttosolve2/open-math-agents/pulls via gh API; HTTP 502",
+  "exact_head_query_after_attempt": {
+    "state": "all",
+    "head": "Atlas-did:codex/mo-181683-r2-h1-certified",
+    "result": []
+  },
+  "exact_author_search_after_attempt": {
+    "total_count": 0,
+    "incomplete_results": false
+  }
 }
