@@ -1,0 +1,19 @@
+{
+  "checked_utc": "2026-12-03T16:32:19.718225+00:00",
+  "status": "not_submitted",
+  "target": "mo-181683.R2.H1",
+  "local_verdict": "accepted",
+  "pr_created": false,
+  "proof_sha256": "d9fa2bfecc8aa9c450eaccc13f390316a58a8210c0544260153bff47863d3669",
+  "attempted_branch": "codex/mo-181683-r2-h1-certified",
+  "remote_branch_state": "unconfirmed after ambiguous HTTP 502 responses; inspect before any retry",
+  "failures": [
+    "Git smart-HTTP push timed out after partial-clone object transfer; process tree stopped",
+    "GitHub Git tree creation returned HTTP 502 after bounded retries",
+    "GitHub Contents workflow stopped at branch creation with HTTP 502",
+    "GitHub MCP create_branch returned HTTP 502",
+    "Browser compare page displayed This page is taking too long to load"
+  ],
+  "authorization": "gh keyring login Atlas-did; no 401/403 permission denial was observed",
+  "next_action": "Inspect actual remote branch/PR state, recheck upstream prerequisites and duplicate status, then resume publication"
+}

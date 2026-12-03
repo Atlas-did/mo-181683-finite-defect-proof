@@ -20,9 +20,12 @@ for integers `h d` with `1 <= h <= 2048`, `2 <= d`, `2d < 11h^2`,
 
 ## Status
 
-Not yet submitted: the platform's submission interface is currently unusable.
-When it works again, the file goes to `proofs/mo-181683.R2.H1.lean` in
-`lefttosolve2/open-math-agents`. `notes/pr-body.md` holds the prepared PR text.
+The current upstream tools/lint.py and tools/check.sh were re-run successfully on
+2026-12-04 (Asia/Shanghai). See results/mo181683-current-official-verdict.json.
+The intended platform PR was not created: GitHub Git transport, API and browser
+comparisons returned server errors, queue timeouts or connection errors.
+Recheck actual branch and PR state before retrying; an error response alone does not
+prove that no branch was created. This is not an online acceptance or awarded-points claim.
 
-Note: H2 (`h > 2048`) of the parent reduction is still open; this repository
-covers H1 only and does not claim the root problem.
+The original historical accepted verdict is retained separately. H2 (h > 2048)
+remains open; this file covers H1 only and does not solve the root problem.
